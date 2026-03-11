@@ -20,7 +20,7 @@ function Navbar({ searchQuery, onSearch, cartCount }) {
   return (
     <nav className="navbar">
       <Link to="/" className="navbar-logo" onClick={closeMobileMenu}>
-        🎬 Movie Booking
+        🎬 Galaxy Movie Studio 
       </Link>
 
       <div className="navbar-search">
